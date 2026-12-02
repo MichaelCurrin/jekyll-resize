@@ -31,7 +31,7 @@ That takes care of:
 - _generating_ the reduced image.
 - providing a _link_ to the file.
 
-See the docs linked below for a more detailed example using the filter with an HTML `img` tag.
+See the docs linked below for a more detailed example using the filter with an HTML `img` tag. And for how to install the GraphicsMagick dependency.
 
 
 ## Documentation
