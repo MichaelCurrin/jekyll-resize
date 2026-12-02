@@ -1,4 +1,4 @@
-# Use-cases
+# Use cases
 
 If your page is loading too slowly because of large images and you can't be bothered to manually create thumbnails (images with reduced dimensions), then this Jekyll filter is for you.
 
